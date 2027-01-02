@@ -1,0 +1,20 @@
+- type: entity
+  parent: BaseItem
+  id: PeaceBone
+  name: peace bone
+  description: A bone brittle to the touch. Break it in your hand to disarm everyone near you.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/peacebone.rsi
+    state: icon
+  - type: Item
+    size: Small
+  - type: AreaDisarm
+    range: 2
+    ignoreUser: true
+    deleteOnUse: true
+    sound:
+      path: /Audio/Effects/snap.ogg
+    popupMessage: The bone snaps!
+  - type: StaticPrice
+    price: 300

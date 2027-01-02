@@ -1,0 +1,63 @@
+- type: entity
+  parent: BaseItem
+  id: BluespaceMarble
+  name: bluespace marble
+  description: A sphere made of bluespace crystal. Touching the center lets you access a little pocket dimension.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/bluespacemarble.rsi
+    state: icon
+  - type: Item
+    size: Tiny
+    shape:
+    - 0,0,0,0
+  - type: Storage
+    grid:
+    - 0,0,2,2
+    maxItemSize: Normal
+    blacklist:
+      tags:
+      - BluespaceStorage
+      components:
+      - Storage
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: StaticPrice
+    price: 500
+
+- type: entity
+  parent: BaseItem
+  id: BluespaceCapsule
+  name: bluespace capsule
+  description: A capsule made of bluespace crystal. Touching the center lets you access a little pocket dimension.
+  components:
+  - type: Sprite
+    sprite: _BRatBites/Objects/Misc/bluespacemarble.rsi
+    state: rod
+  - type: Item
+    size: Tiny
+    shape:
+    - 0,0,0,0
+  - type: Storage
+    grid:
+    - 0,0,6,0
+    maxItemSize: Huge
+    blacklist:
+      tags:
+      - BluespaceStorage
+      components:
+      - Storage
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: StaticPrice
+    price: 500

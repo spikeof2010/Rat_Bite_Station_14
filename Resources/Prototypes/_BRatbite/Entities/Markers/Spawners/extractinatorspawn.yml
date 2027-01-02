@@ -24,6 +24,12 @@
         weight: 0.5
       - id: JawBoomerang
         weight: 1
+      - id: PeaceBone
+        weight: 0.25
+      - id: BluespaceMarble
+        weight: 0.25
+      - id: BluespaceCapsule
+        weight: 0.05
       - id: MaterialDiamond1
         weight: 0.1
       - id: MobTick
